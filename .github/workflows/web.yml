@@ -37,6 +37,11 @@ jobs:
           godot --headless --export-release "Web" build/web/index.html
           ls -la build/web
           test -f build/web/index.wasm
+      - name: Add Theo Thermal
+        run: |
+          cp -r theo-thermal build/web/theo-thermal
+          rm build/web/theo-thermal/.gdignore
+          sed -i "s/__BUILD__/$GITHUB_SHA/" build/web/theo-thermal/sw.js
       - uses: actions/upload-pages-artifact@v3
         with:
           path: build/web

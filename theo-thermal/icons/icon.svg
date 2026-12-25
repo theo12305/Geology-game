@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <path fill="#8fd6d9" d="M0 0h512v512H0z"/>
+  <path fill="#d9a45b" d="M0 250q128-26 256 0t256 0v262H0z"/>
+  <path fill="#b4483c" d="M0 345q128-26 256 0t256 0v167H0z"/>
+  <path fill="#7f2f33" d="M0 440q128-26 256 0t256 0v72H0z"/>
+  <g transform="translate(256 262) scale(5.1)">
+    <path fill="#c9ced6" d="M-15 2h30L0 31z"/><path fill="#8d95a3" d="M3 2h12L0 31z"/>
+    <path fill="none" stroke="#4c5160" stroke-width="2.6" d="M-12 8l24 4M-8 16l16 3M-4 24l8 1"/>
+    <rect fill="#ff6a2b" x="-18" y="-13" width="36" height="17" rx="6"/><path fill="#c94712" d="M4-13h10V4H4z"/><circle fill="#ffe27a" cx="-10" cy="-4" r="3"/>
+    <path fill="#d9501e" d="M-13-21q-7-14 1-18Q-4-12 0-9q4-3 12-30 8 4 1 18Q0 0-13-21z"/>
+    <ellipse fill="#f7c49b" cy="-23" rx="11" ry="10"/>
+    <path fill="#d9501e" d="M-11-20q11-3 22 0Q8-8 0-7-8-8-11-20z"/><ellipse fill="#ee9f77" cy="-20" rx="4" ry="3.4"/>
+    <g fill="#fff"><circle cx="-4.6" cy="-25" r="2.8"/><circle cx="4.6" cy="-25" r="2.8"/></g><g fill="#2b1a24"><circle cx="-4.2" cy="-24.6" r="1.6"/><circle cx="5" cy="-24.6" r="1.6"/></g>
+    <path fill="#ffd23f" d="M-12.500-28a12.500 12.500 0 0125 0z"/><path fill="#e0a91c" d="M6.750-38.500A12.500 12.500 0 0112.500-28H3z"/><path fill="#ffd23f" d="M-15-30h30v4h-30z"/><circle fill="#fff" cy="-34" r="4"/>
+  </g>
+</svg>

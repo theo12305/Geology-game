@@ -114,6 +114,19 @@ the goal card to fold it away.
 To refresh the photos, edit the `wiki` (article) or add a `photo` (Commons file name) field in the data
 files and push; the **Fetch photos** workflow downloads them and commits the result.
 
+## Theo Thermal
+
+A second, separate game in this repository: an arcade drilling game in `theo-thermal/`. Steer a dwarf
+driller through the rock layers of south-west Germany and bring up heat for a snowy village.
+
+Open **https://theo12305.github.io/Geology-game/theo-thermal/** in Chrome on your phone and choose
+**Install app** (or **Add to Home screen**) in the menu. It opens full screen with its own icon and works
+offline after the first visit. Progress is saved on the phone.
+
+It is plain HTML and JavaScript with no build step. To try it on a computer, run
+`python3 -m http.server` in `theo-thermal/` and open http://localhost:8000. Every push to `main` publishes
+it together with Deep Strata. A new file has to be added to the `FILES` list in `sw.js` to work offline.
+
 ## Project layout
 
 | Path | What it holds |
@@ -127,6 +140,7 @@ files and push; the **Fetch photos** workflow downloads them and commits the res
 | `scripts/ui_theme.gd` | Interface theme, high-contrast palette and pixel icons. |
 | `scripts/sfx.gd` | Sound effects synthesised at startup. |
 | `scripts/field_kit.gd`, `codex.gd`, `craft.gd`, `school.gd`, `settings.gd` | The Bag, Codex, Workshop, Field School and Settings menus. |
+| `theo-thermal/` | The Theo Thermal game: page, game code, fonts, icons and offline support. |
 | `tests/smoke_test.gd` | Automated check of data, world, identification, crafting, progression, menus and saving. |
 
 Run the test with `godot --headless --path . res://tests/smoke_test.tscn` (exit code 0 means it passed).
